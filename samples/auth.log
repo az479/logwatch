@@ -1,0 +1,22 @@
+Jan  5 10:00:01 web01 sshd[8841]: Connection from 198.51.100.14 port 44122 on 10.0.0.5 port 22
+Jan  5 10:00:02 web01 sshd[8841]: Invalid user admin from 198.51.100.14 port 44122
+Jan  5 10:00:03 web01 sshd[8841]: Failed password for invalid user admin from 198.51.100.14 port 44122 ssh2
+Jan  5 10:00:04 web01 sshd[8842]: Invalid user root from 198.51.100.14 port 44130
+Jan  5 10:00:05 web01 sshd[8842]: Failed password for invalid user root from 198.51.100.14 port 44130 ssh2
+Jan  5 10:00:06 web01 sshd[8843]: Failed password for deploy from 198.51.100.14 port 44138 ssh2
+Jan  5 10:00:07 web01 sshd[8844]: Failed password for deploy from 198.51.100.14 port 44146 ssh2
+Jan  5 10:00:08 web01 sshd[8845]: Failed password for deploy from 198.51.100.14 port 44154 ssh2
+Jan  5 10:00:12 web01 sshd[8846]: Accepted publickey for deploy from 10.0.1.7 port 51922 ssh2
+Jan  5 10:03:00 web01 sshd[8850]: Connection closed by 203.0.113.99 port 61234 [preauth]
+Jan  5 10:04:11 web01 sshd[8851]: Failed password for invalid user test from 203.0.113.99 port 61240 ssh2
+Jan  5 10:05:20 web01 sshd[8852]: Failed password for invalid user oracle from 203.0.113.99 port 61245 ssh2
+Jan  5 10:06:33 web01 sshd[8853]: Failed password for invalid user postgres from 203.0.113.99 port 61251 ssh2
+Jan  5 10:07:59 web01 sshd[8854]: Failed password for invalid user git from 203.0.113.99 port 61260 ssh2
+Jan  5 10:09:02 web01 sshd[8855]: Failed password for invalid user ubuntu from 203.0.113.99 port 61271 ssh2
+Jan  5 10:20:10 web01 sshd[8858]: Failed password for root from 192.0.2.44 port 40110 ssh2
+Jan  5 10:21:30 web01 sshd[8859]: Failed password for root from 192.0.2.44 port 40118 ssh2
+Jan  5 10:22:10 web01 sshd[8860]: Failed password for root from 192.0.2.44 port 40122 ssh2
+Jan  5 10:22:41 web01 sshd[8861]: Accepted password for root from 192.0.2.44 port 40130 ssh2
+Jan  5 10:23:01 web01 sshd[8862]: session opened for user root by root(uid=0)
+Jan  5 10:31:15 web01 systemd[1]: Started Daily apt download activities.
+Jan  5 10:44:02 web01 sshd[8870]: Accepted publickey for deploy from 10.0.1.7 port 52044 ssh2
